@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "source_revision": "RC4",
+  "steam_build": 27079173,
+  "manual_acceptance": "owner confirmed in game",
+  "archives": [
+    {
+      "label": "A",
+      "folder": "AC8_F35C_Beast_Mode_A_Twin_Hangar_RC4",
+      "name": "AC8_F35C_Beast_Mode_A_Twin_Hangar_RC4_Build27079173_offline-test.zip",
+      "size": 4512778,
+      "sha256": "4e3639b2c3bd6396c3bbe945b41f42a96042dfc2631af25cbfc8b08193a81140",
+      "slots": [
+        "LACM 20/10",
+        "2AAM 30/14",
+        "QAAM 24/10"
+      ],
+      "chunks": 16
+    },
+    {
+      "label": "B",
+      "folder": "AC8_F35C_Beast_Mode_B_Twin_Hangar_RC4",
+      "name": "AC8_F35C_Beast_Mode_B_Twin_Hangar_RC4_Build27079173_offline-test.zip",
+      "size": 5023643,
+      "sha256": "504e326aefd11ef549d186fb8bcab50abce8365928ce98d05696d9da92868dd5",
+      "slots": [
+        "SOD 26/14",
+        "SASM 20/10",
+        "6AAM 30/18"
+      ],
+      "chunks": 24
+    },
+    {
+      "label": "B Unlock Fix",
+      "folder": "AC8_F35C_Beast_Mode_B_Unlock_Fix_Twin_Hangar_RC4",
+      "name": "AC8_F35C_Beast_Mode_B_Unlock_Fix_Twin_Hangar_RC4_Build27079173_offline-test.zip",
+      "size": 5433930,
+      "sha256": "eda0a795a25c18fc27a944588b71f3ff844ec268047ab88323e880e603be46ed",
+      "slots": [
+        "SASM 20/10",
+        "SOD 26/14",
+        "6AAM 30/18"
+      ],
+      "chunks": 27
+    }
+  ]
+}

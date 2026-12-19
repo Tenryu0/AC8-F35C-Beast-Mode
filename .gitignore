@@ -1,0 +1,11 @@
+*.zip
+*.pak
+*.utoc
+*.ucas
+*.uasset
+*.ubulk
+*.uexp
+*.exe
+*.dll
+__pycache__/
+.cache/
