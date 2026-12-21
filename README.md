@@ -26,3 +26,7 @@ Campaign ammunition: single-equipped / secondary-equipped.
 **Optional B purchase bridge:** If SOD is locked in SP1 and cannot be purchased with B installed, exit and remove B. Install **B Unlock Fix** by itself. In the same campaign save, purchase SOD from SP2 through the normal game UI if offered. Let the game save, exit, remove the Fix, and reinstall B. Confirm SOD in SP1. Not for A; it does not edit saves or grant items for free.
 
 All three RC4 archives were accepted in-game by the project owner on **Steam Build 27079173**. The original ZIP filenames include `offline-test`; the release uses those accepted bytes unchanged. Other builds and multiplayer are not supported.
+
+## License scope
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC) applies to new original contributions solely owned by Tenryu0 introduced after commit `3c1ebac3d307dddd86dc5350e4c0e0df9daedfa4`. Section 2 excludes Anthropic and other defined parties while preserving independent users’ choice of tools for their own purposes. Prior versions, upstream code, third-party contributions and game assets retain their existing terms.
