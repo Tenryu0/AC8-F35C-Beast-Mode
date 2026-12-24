@@ -1,4 +1,4 @@
-"""Check an accepted F-35C RC4 archive without extracting it."""
+"""Check an accepted F-35C Beast Mode archive without extracting it."""
 import hashlib
 import json
 import sys

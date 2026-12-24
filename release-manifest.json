@@ -1,37 +1,48 @@
 {
-  "version": "1.0.0",
-  "source_revision": "RC4",
-  "steam_build": 27079173,
+  "version": "1.0.1",
+  "source_revision": "RC5",
+  "steam_build": 27524536,
   "manual_acceptance": "owner confirmed in game",
   "archives": [
     {
       "label": "A",
-      "folder": "AC8_F35C_Beast_Mode_A_Twin_Hangar_RC4",
-      "name": "AC8_F35C_Beast_Mode_A_Twin_Hangar_RC4_Build27079173_offline-test.zip",
-      "size": 4512778,
-      "sha256": "4e3639b2c3bd6396c3bbe945b41f42a96042dfc2631af25cbfc8b08193a81140",
+      "release_tag": "v1.0.1",
+      "folder": "AC8_F35C_Beast_Mode_A_Wingmen_Fix_RC5",
+      "name": "AC8_F35C_Beast_Mode_A_Wingmen_Fix_RC5_Build27524536_offline-test.zip",
+      "size": 4519408,
+      "sha256": "5243e5bf9e5103d842a5496f5e4b390a0ed6d75cd2cfcddbf42260d7c7332aa6",
       "slots": [
         "LACM 20/10",
         "2AAM 30/14",
         "QAAM 24/10"
       ],
-      "chunks": 16
+      "wingman_slots": [
+        "2AAM",
+        "QAAM"
+      ],
+      "chunks": 18
     },
     {
       "label": "B",
-      "folder": "AC8_F35C_Beast_Mode_B_Twin_Hangar_RC4",
-      "name": "AC8_F35C_Beast_Mode_B_Twin_Hangar_RC4_Build27079173_offline-test.zip",
-      "size": 5023643,
-      "sha256": "504e326aefd11ef549d186fb8bcab50abce8365928ce98d05696d9da92868dd5",
+      "release_tag": "v1.0.1",
+      "folder": "AC8_F35C_Beast_Mode_B_Wingmen_Fix_RC5",
+      "name": "AC8_F35C_Beast_Mode_B_Wingmen_Fix_RC5_Build27524536_offline-test.zip",
+      "size": 5037273,
+      "sha256": "4a80f2445dcf4e1b1a835a6f5bfe86b14d84e3fb8a3eb0fe8ebd4b2fd16f6a9e",
       "slots": [
         "SOD 26/14",
         "SASM 20/10",
         "6AAM 30/18"
       ],
-      "chunks": 24
+      "wingman_slots": [
+        "SASM",
+        "6AAM"
+      ],
+      "chunks": 26
     },
     {
       "label": "B Unlock Fix",
+      "release_tag": "v1.0.0",
       "folder": "AC8_F35C_Beast_Mode_B_Unlock_Fix_Twin_Hangar_RC4",
       "name": "AC8_F35C_Beast_Mode_B_Unlock_Fix_Twin_Hangar_RC4_Build27079173_offline-test.zip",
       "size": 5433930,
